@@ -86,8 +86,8 @@ static void put_glyph(uint8_t *buf, uint8_t ch, const jmfont_screen_descriptor_t
 /**
  * Given a string, draws it to the buffer using the given font.
  */
-static void text_draw_puts(uint8_t *buf, const char *s, const jmfont_screen_descriptor_t *sd,
-                           const jmfont_t *font, int x, int y)
+void text_draw_puts(uint8_t *buf, const char *s, const jmfont_screen_descriptor_t *sd,
+		    const jmfont_t *font, int x, int y)
 {
     int xn = x;
     for(; *s; s++)

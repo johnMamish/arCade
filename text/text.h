@@ -51,4 +51,7 @@ void text_scroller_draw(uint8_t *buf, text_scroller_t *ts);
 void text_scroller_advance(text_scroller_t *ts, int dt_usec);
 void text_scroller_reset(text_scroller_t *ts);
 
+void text_draw_puts(uint8_t *buf, const char *s, const jmfont_screen_descriptor_t *sd,
+		    const jmfont_t *font, int x, int y);
+
 #endif
